@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modularte Móveis - Redes Sociais</title>
+    
+    <!-- Importar Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            light: '#F4F1ED',
+                            sand: '#D5CABD',
+                            taupe: '#8C7D70',
+                            dark: '#232323',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0d0d0d; color: #F4F1ED; font-family: 'Outfit', sans-serif; }
+        
+        .chic-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.4s ease;
+        }
+        .chic-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(213, 202, 189, 0.3);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -10px rgba(0,0,0,0.5);
+        }
+        
+        .download-btn {
+            transition: all 0.3s ease;
+        }
+        .download-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="antialiased py-12 px-6 lg:px-20 min-h-screen">
+
+    <header class="max-w-7xl mx-auto text-center mb-16 pt-8 border-b border-brand-sand/20 pb-12">
+        <div class="w-12 h-12 bg-brand-taupe rounded-full flex items-center justify-center font-bold text-white text-xl mx-auto mb-6 shadow-[0_0_15px_rgba(140,125,112,0.5)]">M</div>
+        <h1 class="text-xs tracking-[0.4em] text-brand-taupe font-semibold uppercase mb-4">Gerador de Assets</h1>
+        <h2 class="text-4xl md:text-5xl font-light mb-6">Redes Sociais <span class="font-medium text-brand-sand">Modularte</span></h2>
+        <p class="max-w-2xl mx-auto text-brand-light/60 font-light text-lg">
+            Abaixo encontra as variações oficiais da sua marca preparadas em resolução 1080x1080. Clique em "Baixar PNG" para guardar a imagem pronta a usar no Instagram.
+        </p>
+    </header>
+
+    <main class="max-w-7xl mx-auto space-y-24">
+
+        <!-- FOTOS DE PERFIL -->
+        <section>
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-px bg-brand-taupe/50 flex-1"></div>
+                <h3 class="text-2xl font-light tracking-wide text-brand-sand">1. Fotos de Perfil (Avatares)</h3>
+                <div class="h-px bg-brand-taupe/50 flex-1"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+                
+                <!-- Perfil 1: Dark -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-2xl mb-6 relative border border-white/10">
+                        <svg id="profile-1" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full absolute inset-0">
+                            <rect width="1080" height="1080" fill="#232323"/>
+                            <g transform="translate(540, 540) scale(9) translate(-57.5, -67.5)">
+                                <path d="M 40 85 V 35 L 65 60 L 90 35 V 85" stroke="#8C7D70" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 L 40 85 M 25 50 L 40 35 M 50 75 L 65 60 M 75 50 L 90 35 M 75 100 L 90 85" stroke="#D5CABD" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 V 50 L 50 75 L 75 50 V 100" stroke="#F4F1ED" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Versão Dark</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Oficial</p>
+                    <button onclick="downloadAsset('profile-1', 'Modularte_Perfil_Dark')" class="download-btn w-full py-3 bg-brand-taupe hover:bg-[#7A6B5E] text-white text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Perfil 2: Light -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-2xl mb-6 relative border border-white/10">
+                        <svg id="profile-2" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full absolute inset-0">
+                            <rect width="1080" height="1080" fill="#F4F1ED"/>
+                            <g transform="translate(540, 540) scale(9) translate(-57.5, -67.5)">
+                                <path d="M 40 85 V 35 L 65 60 L 90 35 V 85" stroke="#8C7D70" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 L 40 85 M 25 50 L 40 35 M 50 75 L 65 60 M 75 50 L 90 35 M 75 100 L 90 85" stroke="#D5CABD" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 V 50 L 50 75 L 75 50 V 100" stroke="#232323" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Versão Light</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Contraste</p>
+                    <button onclick="downloadAsset('profile-2', 'Modularte_Perfil_Light')" class="download-btn w-full py-3 bg-brand-light text-brand-dark hover:bg-white text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Perfil 3: Taupe -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-2xl mb-6 relative border border-white/10">
+                        <svg id="profile-3" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full absolute inset-0">
+                            <rect width="1080" height="1080" fill="#8C7D70"/>
+                            <g transform="translate(540, 540) scale(9) translate(-57.5, -67.5)">
+                                <path d="M 40 85 V 35 L 65 60 L 90 35 V 85" stroke="rgba(35,35,35,0.3)" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 L 40 85 M 25 50 L 40 35 M 50 75 L 65 60 M 75 50 L 90 35 M 75 100 L 90 85" stroke="rgba(244,241,237,0.5)" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 V 50 L 50 75 L 75 50 V 100" stroke="#232323" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Versão Taupe</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Amadeirado</p>
+                    <button onclick="downloadAsset('profile-3', 'Modularte_Perfil_Taupe')" class="download-btn w-full py-3 bg-brand-taupe hover:bg-[#7A6B5E] text-white text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Perfil 4: Sand -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-2xl mb-6 relative border border-white/10">
+                        <svg id="profile-4" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full absolute inset-0">
+                            <rect width="1080" height="1080" fill="#D5CABD"/>
+                            <g transform="translate(540, 540) scale(9) translate(-57.5, -67.5)">
+                                <path d="M 40 85 V 35 L 65 60 L 90 35 V 85" stroke="#F4F1ED" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 L 40 85 M 25 50 L 40 35 M 50 75 L 65 60 M 75 50 L 90 35 M 75 100 L 90 85" stroke="#8C7D70" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 V 50 L 50 75 L 75 50 V 100" stroke="#232323" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Versão Sand</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Elegante</p>
+                    <button onclick="downloadAsset('profile-4', 'Modularte_Perfil_Sand')" class="download-btn w-full py-3 bg-brand-sand hover:bg-[#C2B5A7] text-brand-dark text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Perfil 5: Pattern -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-2xl mb-6 relative border border-brand-taupe/30">
+                        <svg id="profile-5" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full absolute inset-0">
+                            <defs>
+                                <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <rect width="40" height="40" fill="#232323"/>
+                                    <circle cx="20" cy="20" r="2" fill="#8C7D70" opacity="0.4"/>
+                                </pattern>
+                            </defs>
+                            <rect width="1080" height="1080" fill="url(#dots)"/>
+                            <g transform="translate(540, 540) scale(9) translate(-57.5, -67.5)">
+                                <path d="M 40 85 V 35 L 65 60 L 90 35 V 85" stroke="#8C7D70" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 L 40 85 M 25 50 L 40 35 M 50 75 L 65 60 M 75 50 L 90 35 M 75 100 L 90 85" stroke="#D5CABD" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                                <path d="M 25 100 V 50 L 50 75 L 75 50 V 100" stroke="#F4F1ED" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Versão Pattern</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Texturizado</p>
+                    <button onclick="downloadAsset('profile-5', 'Modularte_Perfil_Pattern')" class="download-btn w-full py-3 bg-brand-dark border border-brand-sand/40 hover:bg-brand-sand hover:text-brand-dark text-white text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CAPAS DE DESTAQUES -->
+        <section>
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-px bg-brand-taupe/50 flex-1"></div>
+                <h3 class="text-2xl font-light tracking-wide text-brand-sand">2. Capas de Destaques</h3>
+                <div class="h-px bg-brand-taupe/50 flex-1"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+                
+                <!-- Destaque 1: Cozinhas -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-xl mb-6 border border-white/5">
+                        <svg id="hl-1" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <rect width="1080" height="1080" fill="#232323"/>
+                            <circle cx="540" cy="540" r="460" stroke="#8C7D70" stroke-width="6" fill="none" opacity="0.2"/>
+                            <g transform="translate(540, 540) scale(16) translate(-12, -12)" fill="none" stroke="#F4F1ED" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                                <line x1="6" y1="2" x2="6" y2="4" />
+                                <line x1="10" y1="2" x2="10" y2="4" />
+                                <line x1="14" y1="2" x2="14" y2="4" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Cozinhas</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Ícone</p>
+                    <button onclick="downloadAsset('hl-1', 'Modularte_Destaque_Cozinhas')" class="download-btn w-full py-3 bg-brand-taupe/20 border border-brand-taupe/50 hover:bg-brand-taupe text-brand-light text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Destaque 2: Salas -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-xl mb-6 border border-white/5">
+                        <svg id="hl-2" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <rect width="1080" height="1080" fill="#232323"/>
+                            <circle cx="540" cy="540" r="460" stroke="#8C7D70" stroke-width="6" fill="none" opacity="0.2"/>
+                            <g transform="translate(540, 540) scale(16) translate(-12, -12)" fill="none" stroke="#D5CABD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" />
+                                <path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Salas</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Ícone</p>
+                    <button onclick="downloadAsset('hl-2', 'Modularte_Destaque_Salas')" class="download-btn w-full py-3 bg-brand-taupe/20 border border-brand-taupe/50 hover:bg-brand-taupe text-brand-light text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Destaque 3: Quartos -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-xl mb-6 border border-white/5">
+                        <svg id="hl-3" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <rect width="1080" height="1080" fill="#232323"/>
+                            <circle cx="540" cy="540" r="460" stroke="#8C7D70" stroke-width="6" fill="none" opacity="0.2"/>
+                            <g transform="translate(540, 540) scale(16) translate(-12, -12)" fill="none" stroke="#8C7D70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 4v16" />
+                                <path d="M2 8h18a2 2 0 0 1 2 2v10" />
+                                <path d="M2 17h20" />
+                                <path d="M6 8v9" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Quartos</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Ícone</p>
+                    <button onclick="downloadAsset('hl-3', 'Modularte_Destaque_Quartos')" class="download-btn w-full py-3 bg-brand-taupe/20 border border-brand-taupe/50 hover:bg-brand-taupe text-brand-light text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Destaque 4: Projetos -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-xl mb-6 border border-white/5">
+                        <svg id="hl-4" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <rect width="1080" height="1080" fill="#232323"/>
+                            <circle cx="540" cy="540" r="460" stroke="#8C7D70" stroke-width="6" fill="none" opacity="0.2"/>
+                            <g transform="translate(540, 540) scale(16) translate(-12, -12)" fill="none" stroke="#D5CABD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                                <path d="m14.5 12.5 2-2" />
+                                <path d="m11.5 9.5 2-2" />
+                                <path d="m8.5 6.5 2-2" />
+                                <path d="m17.5 15.5 2-2" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Projetos</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Ícone</p>
+                    <button onclick="downloadAsset('hl-4', 'Modularte_Destaque_Projetos')" class="download-btn w-full py-3 bg-brand-taupe/20 border border-brand-taupe/50 hover:bg-brand-taupe text-brand-light text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+                <!-- Destaque 5: Dicas -->
+                <div class="chic-card rounded-3xl p-6 flex flex-col items-center">
+                    <div class="w-full aspect-square rounded-full overflow-hidden shadow-xl mb-6 border border-white/5">
+                        <svg id="hl-5" viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <rect width="1080" height="1080" fill="#232323"/>
+                            <circle cx="540" cy="540" r="460" stroke="#8C7D70" stroke-width="6" fill="none" opacity="0.2"/>
+                            <g transform="translate(540, 540) scale(16) translate(-12, -12)" fill="none" stroke="#F4F1ED" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.9 1.3 1.5 1.5 2.5" />
+                                <path d="M9 18h6" />
+                                <path d="M10 22h4" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Dicas & Infos</h4>
+                    <p class="text-[10px] text-white/40 mb-4 tracking-widest uppercase">Ícone</p>
+                    <button onclick="downloadAsset('hl-5', 'Modularte_Destaque_Dicas')" class="download-btn w-full py-3 bg-brand-taupe/20 border border-brand-taupe/50 hover:bg-brand-taupe text-brand-light text-xs font-bold rounded-xl tracking-wider">BAIXAR PNG</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Script de Exportação (Magia do Canvas para PNG) -->
+    <script>
+        function downloadAsset(svgId, fileName) {
+            const btn = event.currentTarget;
+            const originalText = btn.innerText;
+            btn.innerText = "PROCESSANDO...";
+            btn.style.opacity = "0.7";
+
+            setTimeout(() => {
+                try {
+                    const svg = document.getElementById(svgId);
+                    const svgData = new XMLSerializer().serializeToString(svg);
+                    const canvas = document.createElement("canvas");
+                    
+                    // Resolução de Exportação Oficial do Instagram (1080x1080)
+                    canvas.width = 1080;
+                    canvas.height = 1080;
+                    const ctx = canvas.getContext("2d");
+                    const img = new Image();
+                    
+                    // Codifica o SVG em Base64 protegendo os caracteres
+                    const encodedData = "data:image/svg+xml;base64," + btoa(unescape(encodeURIComponent(svgData)));
+                    
+                    img.onload = function() {
+                        ctx.drawImage(img, 0, 0);
+                        const pngUrl = canvas.toDataURL("image/png");
+                        
+                        // Cria o link invisível e força o download
+                        const a = document.createElement("a");
+                        a.download = fileName + ".png";
+                        a.href = pngUrl;
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+
+                        // Restaura o botão
+                        btn.innerText = "DOWNLOAD CONCLUÍDO!";
+                        btn.style.backgroundColor = "#D5CABD";
+                        btn.style.color = "#232323";
+                        btn.style.opacity = "1";
+                        
+                        setTimeout(() => {
+                            btn.innerText = originalText;
+                            btn.style = "";
+                        }, 3000);
+                    };
+                    
+                    img.src = encodedData;
+                } catch (error) {
+                    console.error("Erro ao gerar imagem:", error);
+                    btn.innerText = "ERRO. TENTE NOVAMENTE";
+                    setTimeout(() => { btn.innerText = originalText; btn.style.opacity = "1"; }, 3000);
+                }
+            }, 100);
+        }
+    </script>
+</body>
+</html>
